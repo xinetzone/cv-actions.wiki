@@ -33,3 +33,18 @@
 *   **论坛或邮件列表:** 一些项目会实用会话式的主题（例如 *“How do I…“* 或 *“What do you think about…“* 来替代 Bug 报告或特性请求）。然而有一些项目关于讨论全部实用问题追踪。
 *   **即时在线聊天:** 有一些项目会实用聊天频道（诸如 Slack 或 IRC），从而能够随意的谈话、协作和快速交流
 </details>
+
+<details>
+<summary>找一个合适的项目做贡献</summary>
+
+
+你也可以利用如下列出的资源来找到合适的新项目：
+
+*   [GitHub 探索](https://github.com/explore/)
+*   [Open Source Friday](https://opensourcefriday.com/)
+*   [First Timers Only](https://www.firsttimersonly.com/)
+*   [CodeTriage](https://www.codetriage.com/)
+*   [24 Pull Requests](https://24pullrequests.com/)
+*   [Up For Grabs](https://up-for-grabs.net/)
+*   [像忍者一样贡献](https://contributor.ninja/)
+</details>
