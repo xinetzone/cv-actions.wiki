@@ -1,5 +1,4 @@
-<details>
-<summary>[有效沟通](https://opensource.guide/zh-cn/how-to-contribute/#有效沟通)</summary>
+### [有效沟通](https://opensource.guide/zh-cn/how-to-contribute/#有效沟通)
 
 无论你处于什么样的目的：仅仅是一次性的贡献，亦或是永久性的加入社区，都的和他人进行沟通和交往，这是你要在开源圈发展必须修炼的技能。
 
